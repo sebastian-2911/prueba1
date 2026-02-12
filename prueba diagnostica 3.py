@@ -24,3 +24,7 @@ with open("promedio_ventas.txt", "w") as archivo:
     for mes in suma:
         promedio = suma[mes] / ContadorMes[mes]
         archivo.write(f"{mes}: {promedio}\n")
+
+
+
+print("Promedio de ventas por mes calculado y guardado en 'promedio_ventas.txt'")
